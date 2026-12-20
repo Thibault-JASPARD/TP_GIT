@@ -14,3 +14,5 @@ Projet realise dans le cadre du TP Git / GitHub afin de versionner un algorithme
 
 ## Execution
 Ouvrir `src/notes_algo_tpgit.alg` dans AlgoBox puis cliquer sur **Tester Algorithme**.
+
+Auteur : Thibault Jaspard
